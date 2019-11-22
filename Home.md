@@ -33,6 +33,6 @@ music_select.html, music_select.css, music_select.js
 
 
 #### 4. 변수 이름 
-* 소문자 시작/대문자로 구분
+* 소문자 시작/대문자로 구분  
 `musicSelected = Null`   
 `perfectCount = -1`
