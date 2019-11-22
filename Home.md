@@ -1,10 +1,10 @@
 ## Git 시작
 1. local 저장소 복사  
-`git clone ____서버 주소___(파일 확인)`
+`git clone ____서버 주소___`
 
 2. 파일 업로드 
 `git add *`  
-`git commit -m '__메시지___'   ex- Add createPattern function By Jisoo`  
+`git commit -m '__메시지___'`   ex- Add createPattern function By Jisoo  
 `git push` ---> 서버(github) 확인  
 
 3. 파일 다운로드
