@@ -28,11 +28,11 @@
 
 
 #### 3. 파일 커지면 여러 파일로 나누기
-index.html , index.css, index.js
+index.html , index.css, index.js  
 music_select.html, music_select.css, music_select.js
 
 
 #### 4. 변수 이름 
 * 소문자 시작/대문자로 구분
-`musicSelected = Null`  
+`musicSelected = Null`   
 `perfectCount = -1`
