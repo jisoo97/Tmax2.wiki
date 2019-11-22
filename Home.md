@@ -16,6 +16,8 @@
 
 ## 공통 참고 사항
 #### Layout 도면 만들기 및 요소에 이름 붙이기
+![Layout Example](https://user-images.githubusercontent.com/31773146/69438003-b3697380-0d87-11ea-9fb2-7a7d7c2be90a.PNG)
+
 
 #### 함수 이름 지정
 * 소문자 시작
